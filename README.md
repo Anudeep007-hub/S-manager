@@ -8,15 +8,14 @@ A modern subscription management platform built with Node.js, Express, MongoDB, 
 - User management
 - Analytics and upcoming renewal notifications
 - API documentation via Swagger UI
-- Dockerized for easy deployment
-- Ready for cloud deployment (AWS ECS, Jenkins CI/CD)
+
 
 ## Getting Started
 
 ### Prerequisites
 - Node.js (v18+ recommended)
 - MongoDB
-- Docker (optional, for containerized deployment)
+
 
 ### Installation
 1. Clone the repository:
@@ -41,11 +40,7 @@ A modern subscription management platform built with Node.js, Express, MongoDB, 
 ```bash
 npm start
 ```
-Or with Docker:
-```bash
-docker build -t subtracker-app .
-docker run --env-file .env.development.local -p 3000:3000 subtracker-app
-```
+
 
 ### API Documentation
 - Swagger UI available at: `http://localhost:3000/api/docs`
@@ -67,10 +62,6 @@ SubTracker/
 ├── README.md
 ```
 
-## Deployment
-- Containerized with Docker
-- CI/CD pipeline with Jenkins
-- Cloud deployment ready for AWS ECS
 
 ## Contributing
 Pull requests are welcome! For major changes, please open an issue first to discuss what you would like to change.
